@@ -282,3 +282,11 @@ val printCurrentVersion by
       group = "version"
       doLast { println(versionDetails.lastTag) }
     }
+
+tasks.withType<JavaCompile>().configureEach {
+  // Checker Framework 3.55 also needs javac's parser package; the Gradle plugin doesn't export it
+  // yet.
+  options.forkOptions.jvmArgs =
+      (options.forkOptions.jvmArgs ?: emptyList()) +
+          "--add-exports=jdk.compiler/com.sun.tools.javac.parser=ALL-UNNAMED"
+}
