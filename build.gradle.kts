@@ -15,7 +15,7 @@ plugins {
   id("com.diffplug.spotless") version "7.2.1"
   checkstyle
   id("info.solidsoft.pitest") version "1.15.0"
-  id("com.groupcdg.pitest.github") version "1.0.7"
+  id("com.arcmutate.github") version "2.3.3"
   id("com.github.spotbugs") version "6.2.6"
   id("io.github.gradle-nexus.publish-plugin") version "2.0.0"
 }
