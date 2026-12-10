@@ -1,7 +1,7 @@
-#Licence file for pitest extensions
-#Mon Oct 23 10:04:21 BST 2023
-expires=23/10/2025
+#Licence file for arcmutate mutation testing https://www.arcmutate.com
+#Wed Sep 03 09:42:50 BST 2025
+expires=03/09/2027
 keyVersion=1
-signature=CrvmcRaYe6/1+L6Z2KRI/mBMjjy+Ueq5yWQaBsIz1D/Oc49RSLeH43YoyEvlRrVRqZ8j0GlV6C4cG+Lbjf8uC6O2MD4cacGObaFgjYrnC6khdQqbS2B4MM5v9LPQHwyzXwzE1e36+zJLADpjqC5Ug6DRsZx/isC9pl+en0hzY3o\=
 packages=eu.aylett.*
+signature=C39XWJ1ndyy+aRnBkw7TlDPZX29N3ldqMJRtgd5qzrxYCOLYjxVhDpWcGZJBgZsKTAv50FEcQuTxDyuqeGSt9calXnoX4akGd/b50howtb94ohBS033Hwk5pZPr9k3jT2cSWAY0+/NgClH+BTnP7EdXe2AaMrtA0FN+gAhFSHHA\=
 type=OSSS
