@@ -38,7 +38,7 @@ repos:
   - id: check-github-workflows
   - id: check-renovate
 - repo: https://github.com/Lucas-C/pre-commit-hooks
-  rev: v1.5.5
+  rev: v1.5.6
   hooks:
   - id: insert-license
     # Skipped in CI because we don't want to update all files even if unchanged
