@@ -11,7 +11,7 @@ plugins {
   signing
   id("eu.aylett.conventions") version "0.7.1"
   id("eu.aylett.plugins.version") version "0.7.1"
-  id("org.checkerframework") version "0.6.57"
+  id("org.checkerframework") version "0.6.61"
   id("com.diffplug.spotless") version "7.2.1"
   checkstyle
   id("info.solidsoft.pitest") version "1.19.0"
