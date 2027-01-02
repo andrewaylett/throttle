@@ -12,7 +12,7 @@ plugins {
   id("eu.aylett.conventions") version "0.7.1"
   id("eu.aylett.plugins.version") version "0.7.1"
   id("org.checkerframework") version "0.6.61"
-  id("com.diffplug.spotless") version "7.2.1"
+  id("com.diffplug.spotless") version "8.12.0"
   checkstyle
   id("info.solidsoft.pitest") version "1.19.0"
   id("com.groupcdg.pitest.github") version "1.0.7"
